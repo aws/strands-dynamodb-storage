@@ -1,13 +1,13 @@
 <div align="center">
   <p>
     <a href="https://aws.amazon.com/dynamodb/">
-      <img src=".github/assets/dynamodb.svg" alt="Amazon DynamoDB" width="78" height="78">
+      <img src=".github/assets/dynamodb.svg" alt="Amazon DynamoDB" width="78" height="78" align="middle">
     </a>
     &nbsp;&nbsp;&nbsp;
     <a href="https://strandsagents.com">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset=".github/assets/strands-dark.svg">
-        <img src=".github/assets/strands.svg" alt="Strands Agents" width="41" height="78">
+        <img src=".github/assets/strands.svg" alt="Strands Agents" width="320" height="46" align="middle">
       </picture>
     </a>
   </p>
